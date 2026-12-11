@@ -543,3 +543,11 @@ existing row is unchanged; the rows by Hagai Baram (@hrb9) and the other contrib
 their wording. AI assistance is not stated for these rows, and no native-speaker review of them is recorded.
 2,372 of them are listed in `drafts/he/vectorcraft.tsv`; the other 16 are strings that other locales hold in
 their `common.tsv`, and a draft list cannot name an override of a shared string.
+
+## VectorCraft: Bengali core workflow (2026-12-11)
+
+68 new rows covering Type, Character, Paragraph, artboards, and export in
+`locales/bn/vectorcraft.tsv`, AI-assisted with OpenAI Codex. The translations
+were written clean-room from the English meaning, using shared Bengali
+terminology. English keys were checked against `vectorcraft@142d6534f27c6f374953b011e91e4c1d4c1f5a44`.
+No native speaker reviewed these rows. Eligible rows are listed as Drafts.
