@@ -543,3 +543,12 @@ existing row is unchanged; the rows by Hagai Baram (@hrb9) and the other contrib
 their wording. AI assistance is not stated for these rows, and no native-speaker review of them is recorded.
 2,372 of them are listed in `drafts/he/vectorcraft.tsv`; the other 16 are strings that other locales hold in
 their `common.tsv`, and a draft list cannot name an override of a shared string.
+
+## VectorCraft Telugu starter catalog (2026-12-11)
+
+Fifteen original Telugu translations for Type, Layers, Artboards, and Export,
+drafted with OpenAI Codex assistance from the plain meaning of the English
+strings in `vectorcraft@9cc4135ee7ac26d22efb2c0022ff89daa05008cc` and following
+the shared terms in `locales/te/common.tsv`. Native-speaker review is pending.
+Twelve entries are listed as Drafts. Weblate excludes the three keys found in
+other locales' shared catalogs: `Artboard`, `Artboards`, and `Export As…`.
