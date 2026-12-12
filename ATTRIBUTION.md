@@ -549,6 +549,10 @@ their `common.tsv`, and a draft list cannot name an override of a shared string.
 Fifteen original Telugu translations for Type, Layers, Artboards, and Export,
 drafted with OpenAI Codex assistance from the plain meaning of the English
 strings in `vectorcraft@9cc4135ee7ac26d22efb2c0022ff89daa05008cc` and following
-the shared terms in `locales/te/common.tsv`. Native-speaker review is pending.
-Twelve entries are listed as Drafts. Weblate excludes the three keys found in
-other locales' shared catalogs: `Artboard`, `Artboards`, and `Export As…`.
+the shared terms in `locales/te/common.tsv`. No human translator is recorded.
+Native-speaker review is pending for all fifteen translations.
+
+Twelve entries are listed in `drafts/te/vectorcraft.tsv`. The Weblate bridge
+will export them once VectorCraft joins its `COMPONENTS` at cutover. The three
+keys found in other locales' shared catalogs (`Artboard`, `Artboards`, and
+`Export As…`) will be excluded from the VectorCraft component as shared keys.
